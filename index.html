@@ -6,31 +6,31 @@
     <title>Spooky Desk</title>
     <link rel="stylesheet" href="styles.css">
     <script src="index.js"></script>
-    <!-- JB Mono -->
+    <!-- Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=The+Girl+Next+Door&display=swap" rel="stylesheet">
 </head>
     <body>
-        <h1>Welcome to the spooky desk</h1>
-        <p>Do you wonder what you would fine here :3c: Spooky~</p>
+        <h1 class="display">Welcome to the spooky desk</h1>
+        <p class="display">Do you wonder what you would fine here :3c: Spooky~</p>
         <main>
             <div class="desk" id="desk">
                 <div class="display" id="notebook">
-                    <h1>Our things <3</h1>
+                    <h2>Our things <3</h2>
                     <p>I have hidden many of our tiny things here... Go and find them!</p>
                 </div>
                 <div class="display drawer draer_vertical" id="top-drawer" onclick="top_opened = true; check_bottom_drawer_visibility()">
                     <h3 class="handwriting">All the memorable things</h3>
-                    <ul>
+                    <ul class="handwriting">
                         <li>When we spend like 13h doing all sort of different things, together or not, in a call~</li>
                         <li>Struggling at the most random thing ever</li>
                         <li>Being really really funny :3</li>
                     </ul>
-                    <p>Omg there are so much more aaaaaaaaaaaaa</p>
+                    <p class="handwriting">Omg there are so much more aaaaaaaaaaaaa</p>
                 </div>
                 <div class="display drawer drawer_horizontal" id="left-drawer" onclick="left_opened = true; check_bottom_drawer_visibility()">
-                    <h6 class="handwriting">Our favourite</h6>
+                    <h4 class="handwriting">Our favourite</h4>
                     <figure>
                         <img src="assets/blahaj.png" alt="An image of IKEA blahaj" height="204" width="216">
                         <figcaption>🏳️‍⚧️ :3</figcaption>
