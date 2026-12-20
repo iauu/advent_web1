@@ -53,6 +53,7 @@ main {
     width: 460px;
     height: 260px;
     margin: 170px auto;
+    z-index: 2;
 }
 
 section.desk_face {
@@ -149,6 +150,11 @@ figure#img_frame {
     flex-direction: column;
 }
 
+.desk {
+    z-index: 2;
+    position: relative;
+}
+
 
 #left-drawer h4 {
     margin: 0;
@@ -160,9 +166,45 @@ figure#img_frame {
 }
 
 .drawer_horizontal {
-    height: 260px;
+    height: 264px;
 }
 
-.draer_vertical {
-    width: 432.5px;
+.drawer_vertical {
+    width: 440px;
+}
+
+#left-drawer {
+    left: -8px;
+    transition: transform .5s ease-out;
+}
+
+#left-drawer:hover {
+    transform: translateX(-245px);
+}
+
+#top-drawer:hover {
+    transform: translateY(-163px);
+}
+
+#top-drawer {
+    top: -8px;
+    transition: transform .5s ease-out;
+}
+
+#right-drawer {
+    left: 398.156px;
+    transition: transform .5s ease-out;
+}
+
+#right-drawer:hover {
+    transform: translateX(63px);
+}
+
+#bottom-drawer {
+    top: 240px;
+    transition: transform .5s ease-out;
+}
+
+#bottom-drawer:hover {
+    transform: translateY(30px);
 }
