@@ -25,7 +25,7 @@
                     </div>
                 </div>
             </section>
-            <div class="display drawer drawer_vertical" id="top-drawer" onclick="top_opened = true; check_bottom_drawer_visibility()">
+            <div class="display drawer drawer_vertical" id="top-drawer" onmouseenter="top_opened = true; check_bottom_drawer_visibility()">
                 <article>
                     <h3 class="handwriting">All the memorable things</h3>
                     <ul class="handwriting">
@@ -36,7 +36,7 @@
                     <p class="handwriting">Omg there are so much more aaaaaaaaaaaaa</p>
                 </article>
             </div>
-            <div class="display drawer drawer_horizontal" id="left-drawer" onclick="left_opened = true; check_bottom_drawer_visibility()">
+            <div class="display drawer drawer_horizontal" id="left-drawer" onmouseenter="left_opened = true; check_bottom_drawer_visibility()">
                 <article>
                     <h4 class="handwriting">Our favourite</h4>
                     <figure id="img_frame">
@@ -45,13 +45,13 @@
                     </figure>
                 </article>
             </div>
-            <div class="display drawer drawer_horizontal" id="right-drawer" onclick="right_opened = true; check_bottom_drawer_visibility()">
+            <div class="display drawer drawer_horizontal" id="right-drawer" onmouseenter="right_opened = true; check_bottom_drawer_visibility()">
                 <article style="flex: 1">
                     <p>Guess :3</p>
                 </article>
             </div>
-            <div class="display drawer drawer_vertical" id="bottom-drawer" style="visibility: hidden">
-                <article>
+            <div class="display drawer drawer_vertical" id="bottom-drawer" style="visibility: hidden; justify-content: center">
+                <article style="text-align: center">
                     <a id="tlock_page_trigger" href="tlock.html">
                         Look inside
                     </a>

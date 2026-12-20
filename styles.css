@@ -208,3 +208,25 @@ figure#img_frame {
 #bottom-drawer:hover {
     transform: translateY(30px);
 }
+
+.persistent_back {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+}
+
+#text {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 5rem 1.5rem 2rem;   /* clears the fixed back-link */
+    line-height: 1.55;
+    text-align: left;
+    white-space: pre-wrap;       /* locked state: the armor's newlines show */
+    overflow-wrap: anywhere;     /* long base64 lines wrap instead of overflowing */
+}
+
+#text p {                        /* decrypted state: normal prose paragraphs */
+    white-space: normal;
+    margin: 0 0 .8em;
+}
+
