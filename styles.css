@@ -143,5 +143,26 @@ figure#img_frame {
     border: 4px solid #8924bf;
     box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.45);
     border-radius: 5px;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
 }
 
+
+#left-drawer h4 {
+    margin: 0;
+}
+
+#left-drawer article {
+    padding: 2.643px 8px;
+    padding-bottom: 8px;
+}
+
+.drawer_horizontal {
+    height: 260px;
+}
+
+.draer_vertical {
+    width: 432.5px;
+}
