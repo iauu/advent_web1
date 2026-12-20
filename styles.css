@@ -35,9 +35,9 @@ h3.display {
     font-weight: 400;
 }
 
-.drawer {
-    display: none;
-}
+/*.drawer {*/
+/*    display: none;*/
+/*}*/
 
 body {
     display: flex;
@@ -84,3 +84,64 @@ section.desk_face {
 #notebook:hover {
     transform: rotate(-15deg) scale(1.05);
 }
+
+
+figure {
+    margin: 0;
+    padding: 8px;
+    background: #fffdf8;
+    font-size: 0.9rem;
+}
+
+article {
+    margin: 0;
+    padding: 8px;
+    background: #65bdfc;
+    font-size: 0.9rem;
+}
+
+article h2,
+article h4,
+article p {
+    margin: 0 0 6px;
+}
+
+article h2 {
+    font-size: 1.3rem;
+}
+
+article h4 {
+    font-size: 1.1rem;
+}
+
+ul {
+    margin: 0;
+    padding-left: 20px;
+    text-align: left;
+}
+
+figure img {
+    object-fit: cover;
+    display: block;
+}
+
+figcaption {
+    font-size: 0.8rem;
+    margin-top: 4px;
+    color: cornflowerblue;
+}
+
+figure#img_frame {
+    width: fit-content;
+}
+
+.drawer {
+    position: absolute;
+    padding: 10px;
+    background-color: #a065bf;
+    z-index: 1;
+    border: 4px solid #8924bf;
+    box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.45);
+    border-radius: 5px;
+}
+

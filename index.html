@@ -26,28 +26,36 @@
                 </div>
             </section>
             <div class="display drawer draer_vertical" id="top-drawer" onclick="top_opened = true; check_bottom_drawer_visibility()">
-                <h3 class="handwriting">All the memorable things</h3>
-                <ul class="handwriting">
-                    <li>When we spend like 13h doing all sort of different things, together or not, in a call-</li>
-                    <li>Struggling at the most random thing ever</li>
-                    <li>Being really really funny :3</li>
-                </ul>
-                <p class="handwriting">Omg there are so much more aaaaaaaaaaaaa</p>
+                <article>
+                    <h3 class="handwriting">All the memorable things</h3>
+                    <ul class="handwriting">
+                        <li>When we spend like 13h doing all sort of different things, together or not, in a call-</li>
+                        <li>Struggling at the most random thing ever</li>
+                        <li>Being really really funny :3</li>
+                    </ul>
+                    <p class="handwriting">Omg there are so much more aaaaaaaaaaaaa</p>
+                </article>
             </div>
             <div class="display drawer drawer_horizontal" id="left-drawer" onclick="left_opened = true; check_bottom_drawer_visibility()">
-                <h4 class="handwriting">Our favourite</h4>
-                <figure>
-                    <img src="assets/blahaj.png" alt="An image of IKEA blahaj" height="204" width="216">
-                    <figcaption>🏳️‍⚧️ :3</figcaption>
-                </figure>
+                <article>
+                    <h4 class="handwriting">Our favourite</h4>
+                    <figure id="img_frame">
+                        <img src="assets/blahaj.png" alt="An image of IKEA blahaj" height="204" width="216">
+                        <figcaption>🏳️‍⚧️ :3</figcaption>
+                    </figure>
+                </article>
             </div>
             <div class="display drawer drawer_horizontal" id="right-drawer" onclick="right_opened = true; check_bottom_drawer_visibility()">
-                <p>Guess :3</p>
+                <article>
+                    <p>Guess :3</p>
+                </article>
             </div>
             <div class="display drawer drawer_horizontal" id="bottom-drawer" style="visibility: hidden">
-                <div id="tlock_page_trigger" onclick="window.location.href = 'tlock.html'">
-                    Look inside
-                </div>
+                <article>
+                    <div id="tlock_page_trigger" onclick="window.location.href = 'tlock.html'">
+                        Look inside
+                    </div>
+                </article>
             </div>
         </main>
         <div id="ending">
